@@ -3,6 +3,9 @@ SentinelOps
 
 ### Secure AI-Driven DevOps Orchestration Framework
 
+<img width="2048" height="1686" alt="image" src="https://github.com/user-attachments/assets/31aa15c6-bb05-4554-845e-f70a7f74265d" />
+
+
 Overview
 --------
 
